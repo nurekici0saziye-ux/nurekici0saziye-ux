@@ -15,6 +15,12 @@
 <li>Oyun geliştirme, mobil uygulamalar, web tasarımı, yapay zekâ ve UI/UX tasarımıyla ilgileniyorum.</li>
 <li>Yeni fikirler üretmeyi, arayüzleri tasarlamayı ve ekip çalışmalarında yer almayı seviyorum.</li>
 </ul>
+</table>
+<h2>İlgi Alanlarım</h2>
+<p align="center">
+<img src="https://img.shields.io/badge/Yazılım%20Geliştirme-7C3AED?style=flat-square" alt="Yazılım">
+<img src="https://img.shields.io/badge/Mobil%20Uygulama-2563EB?style=flat-square" alt="Mobil">
+</p>
 
   <h2>Projelerim</h2>
 <p align="center"><a href="https://bugunnereye.meccode.com/"><img src="https://bugunnereye.meccode.com/img/banner.webp" alt="BugünNereye — Her keşif yeni bir hikâye" width="75%"></a></p>
@@ -44,20 +50,6 @@
 <a href="https://www.linkedin.com/in/saziyenurekici/"><img src="https://img.shields.io/badge/LinkedIn-Profilim-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
-<hr>
-<h2>Hakkımda</h2>
-<ul>
-<li>Yozgat Bozok Üniversitesi — Bilgisayar Programcılığı öğrencisiyim.</li>
-<li>Yazılım alanında öğrenme ve gelişme sürecindeyim.</li>
-<li>Oyun geliştirme, mobil uygulamalar, web tasarımı, yapay zekâ ve UI/UX tasarımıyla ilgileniyorum.</li>
-<li>Yeni fikirler üretmeyi, arayüzleri tasarlamayı ve ekip çalışmalarında yer almayı seviyorum.</li>
-</ul>
 
 <table>
 </td></tr>
-</table>
-<h2>İlgi Alanlarım</h2>
-<p align="center">
-<img src="https://img.shields.io/badge/Yazılım%20Geliştirme-7C3AED?style=flat-square" alt="Yazılım">
-<img src="https://img.shields.io/badge/Mobil%20Uygulama-2563EB?style=flat-square" alt="Mobil">
-</p>
