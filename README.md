@@ -2,7 +2,6 @@
 <h3 align="center">Her satır kod, yeni bir keşif.</h3>
 <p align="center">Yazılım ve oyun tasarımı yolculuğumda yeni şeyler öğreniyor, fikirleri projelere dönüştürmeyi keşfediyorum.</p>
 <p align="center">
-  <h2>Projelerim</h2>
 <a href="https://bugunnereye.meccode.com/"><img src="https://img.shields.io/badge/BUGÜNNEREYE-Web%20Sitesi-7C3AED?style=for-the-badge" alt="BugünNereye"></a>
 <a href="https://github.com/duyguozkan/bugunnereye"><img src="https://img.shields.io/badge/GitHub-Proje%20Deposu-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 <a href="https://www.linkedin.com/in/saziyenurekici/"><img src="https://img.shields.io/badge/LinkedIn-Profilim-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -17,6 +16,7 @@
 <li>Yeni fikirler üretmeyi, arayüzleri tasarlamayı ve ekip çalışmalarında yer almayı seviyorum.</li>
 </ul>
 
+  <h2>Projelerim</h2>
 <p align="center"><a href="https://bugunnereye.meccode.com/"><img src="https://bugunnereye.meccode.com/img/banner.webp" alt="BugünNereye — Her keşif yeni bir hikâye" width="75%"></a></p>
 <h3 align="center">BugünNereye uygulamasından</h3>
 <p align="center">Şehrini keşfet, arkadaşlarınla birlikte yaşa. Uygulamanın ekranlarına göz at.</p>
@@ -52,7 +52,7 @@
 <li>Oyun geliştirme, mobil uygulamalar, web tasarımı, yapay zekâ ve UI/UX tasarımıyla ilgileniyorum.</li>
 <li>Yeni fikirler üretmeyi, arayüzleri tasarlamayı ve ekip çalışmalarında yer almayı seviyorum.</li>
 </ul>
-<h2>Projelerim</h2>
+
 <table>
 </td></tr>
 </table>
