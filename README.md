@@ -2,6 +2,7 @@
 <h3 align="center">Her satır kod, yeni bir keşif.</h3>
 <p align="center">Yazılım ve oyun tasarımı yolculuğumda yeni şeyler öğreniyor, fikirleri projelere dönüştürmeyi keşfediyorum.</p>
 <p align="center">
+  <h2>Projelerim</h2>
 <a href="https://bugunnereye.meccode.com/"><img src="https://img.shields.io/badge/BUGÜNNEREYE-Web%20Sitesi-7C3AED?style=for-the-badge" alt="BugünNereye"></a>
 <a href="https://github.com/duyguozkan/bugunnereye"><img src="https://img.shields.io/badge/GitHub-Proje%20Deposu-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 <a href="https://www.linkedin.com/in/saziyenurekici/"><img src="https://img.shields.io/badge/LinkedIn-Profilim-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -59,14 +60,7 @@
 </ul>
 <h2>Projelerim</h2>
 <table>
-<tr>
-<td width="100%" valign="top">
-<h3 align="center">BugünNereye · OYUN</h3>
-<a href="https://bugunnereye.meccode.com/"><img src="https://bugunnereye.meccode.com/img/oyun.webp" alt="BugünNereye OYUN ekranı" width="75%"></a>
-<p><strong>Kayıp Mektup</strong>, BugünNereye uygulamasının OYUN modülü içinde yer alan gizli hain temalı oyundur. Bulmacalar, görevler ve oylamalar etrafında ilerleyen bir oyun fikri.</p>
-<p align="center"><a href="https://bugunnereye.meccode.com/">Web sitesi</a> · <a href="https://github.com/duyguozkan/bugunnereye">GitHub deposu</a></p>
-</td>
-</tr>
+</td></tr>
 </table>
 <h2>İlgi Alanlarım</h2>
 <p align="center">
