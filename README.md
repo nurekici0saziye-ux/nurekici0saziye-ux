@@ -5,7 +5,7 @@
 <p align="center">Şehrini keşfet, arkadaşlarınla birlikte yaşa. Uygulamanın ekranlarına göz at.</p>
 <table>
 <tr>
-<td width="33%" align="center"><a href="https://bugunnereye.meccode.com/#ozellik-ana-sayfa"><img src="https://bugunnereye.meccode.com/img/home.webp" alt="BugünNereye ana sayfa" width="100%"></a><br><strong>Ana sayfa</strong></td>
+<td width="33%" align="center"><a href="https://bugunnereye.meccode.com/#ozellik-ana-sayfa"><img src="https://bugunnereye.meccode.com/img/home.webp" alt="BugünNereye ana sayfa" width="50%"></a><br><strong>Ana sayfa</strong></td>
 <td width="33%" align="center"><a href="https://bugunnereye.meccode.com/#ozellik-dunyaya-acil"><img src="https://bugunnereye.meccode.com/img/world.webp" alt="Dünyaya Açıl ekranı" width="100%"></a><br><strong>Dünyaya Açıl</strong></td>
 <td width="33%" align="center"><a href="https://bugunnereye.meccode.com/#ozellik-firar"><img src="https://bugunnereye.meccode.com/img/firar.webp" alt="Firar ekranı" width="100%"></a><br><strong>Firar</strong></td>
 </tr>
