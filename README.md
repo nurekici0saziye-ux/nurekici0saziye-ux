@@ -28,8 +28,7 @@
 <tr>
 <td width="33%" align="center"><a href="https://bugunnereye.meccode.com/#ozellik-oyun"><img src="https://bugunnereye.meccode.com/img/oyun.webp" alt="OYUN Merkezi ekranı" width="75%"></a><br><strong>OYUN</strong></td>
 <td width="33%" align="center"><a href="https://bugunnereye.meccode.com/#ozellik-hero-x"><img src="https://bugunnereye.meccode.com/img/herox.webp" alt="HERO X ekranı" width="75%"></a><br><strong>HERO X</strong></td>
-<td width="33%" align="center"><a href="https://bugunnereye.meccode.com/#ozellik-sohbet"><img src="https://bugunnereye.meccode.com/img/chat.webp" alt="Sohbet ekranı" width="75%"></a><br><strong>Sohbet</strong></td>
-</tr>
+
 </table>
 <p align="center"><a href="https://bugunnereye.meccode.com/"><img src="https://img.shields.io/badge/Uygulamayı%20Keşfet-bugunnereye.meccode.com-22D3EE?style=for-the-badge&logo=googlechrome&logoColor=08111F" alt="BugünNereye uygulamasını keşfet"></a></p>
 <h2>Projelerim</h2>
@@ -63,7 +62,7 @@
 <tr>
 <td width="100%" valign="top">
 <h3 align="center">BugünNereye · OYUN</h3>
-<a href="https://bugunnereye.meccode.com/"><img src="https://bugunnereye.meccode.com/img/oyun.webp" alt="BugünNereye OYUN ekranı" width="100%"></a>
+<a href="https://bugunnereye.meccode.com/"><img src="https://bugunnereye.meccode.com/img/oyun.webp" alt="BugünNereye OYUN ekranı" width="75%"></a>
 <p><strong>Kayıp Mektup</strong>, BugünNereye uygulamasının OYUN modülü içinde yer alan gizli hain temalı oyundur. Bulmacalar, görevler ve oylamalar etrafında ilerleyen bir oyun fikri.</p>
 <p align="center"><a href="https://bugunnereye.meccode.com/">Web sitesi</a> · <a href="https://github.com/duyguozkan/bugunnereye">GitHub deposu</a></p>
 </td>
